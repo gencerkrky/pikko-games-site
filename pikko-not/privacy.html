@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="../assets/favicon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Pikko Notes</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: .9rem; margin-top: 0; }
+  a { color: #6a5ae0; }
+  @media (prefers-color-scheme: dark) { a { color: #8f80ff; } .updated { color: #aaa; } }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid #8883; vertical-align: top; }
+  th { font-weight: 600; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy: Pikko Notes</h1>
+<p class="updated"><a href="../">Pikko Games</a> · Last updated 8 December 2026 ·
+  <a href="#tr">Türkçe</a> · <a href="#es">Español</a></p>
+
+<p>
+  Pikko Notes (Android package <code>com.pikkogames.notes</code>, iOS app
+  "Pikko: AI Voice Recorder") records audio on your phone and, when you ask
+  it to, turns a recording into a transcript, a summary and answers to your
+  questions. This policy explains what leaves your phone, why, and for how long.
+</p>
+
+<h2>Who we are</h2>
+<p>
+  Pikko Games is an individual developer based in Türkiye and is the data
+  controller for this app. Contact: <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a>.
+</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>No account, no name, no email. The app works with an anonymous ID.</li>
+  <li>Your recordings, transcripts and notes are stored on your phone only.</li>
+  <li>Audio leaves your phone only when a recording is transcribed. Our server
+    passes it to Google's Gemini API in memory and never saves it.</li>
+  <li>Your recordings and transcripts are not used to train AI models.</li>
+  <li>No ads, no advertising ID, no tracking across apps, no analytics SDK.</li>
+</ul>
+
+<h2>What stays on your phone</h2>
+<p>Audio files, transcripts, summaries, your questions and answers, speaker
+  names you set, your word list (vocabulary) and your settings. They are
+  removed when you delete a note, use <em>Settings → Delete all recordings and
+  notes</em>, or uninstall the app. They are not backed up by us.</p>
+
+<h2>What leaves your phone, and why</h2>
+<table>
+  <tr><th>Data</th><th>Sent to</th><th>Why</th><th>Kept</th></tr>
+  <tr><td>Audio of a recording you transcribe, its length, the chosen template and your word list</td>
+    <td>Our server (Google Cloud Functions, Belgium, europe-west1), then the Google Gemini API</td>
+    <td>To produce the transcript and summary</td>
+    <td>Not stored by us. Processed in memory only. Google may keep request data for a limited time to detect abuse, as its Gemini API terms describe, and does not use paid API data to train its models.</td></tr>
+  <tr><td>Transcript text, when you create a summary of a long recording or ask a question</td>
+    <td>Our server, then the Google Gemini API</td>
+    <td>To write the summary or answer the question</td>
+    <td>Not stored by us (same as above)</td></tr>
+  <tr><td>Anonymous user ID</td><td>Google Firebase Authentication</td>
+    <td>To keep your monthly allowance and subscription together without an account</td>
+    <td>Until you ask us to delete it</td></tr>
+  <tr><td>Usage counters: minutes transcribed this month, questions asked, question packs, subscription end date, technical records of long recordings (template and part numbers, no audio or text), times of recent questions</td>
+    <td>Google Cloud Firestore (europe-west1)</td>
+    <td>To apply the free allowance, the subscription and fair-use limits</td>
+    <td>Counters are reset every month; records are deleted on request</td></tr>
+  <tr><td>Purchase and subscription status, anonymous user ID, store receipt</td>
+    <td>RevenueCat, Inc. (USA), and Google Play or the Apple App Store</td>
+    <td>To sell and verify subscriptions and question packs</td>
+    <td>As long as needed for billing, tax and refunds</td></tr>
+  <tr><td>A device integrity signal</td>
+    <td>Google Play Integrity (Android) or Apple App Attest / DeviceCheck (iOS), through Firebase App Check</td>
+    <td>To block requests that do not come from the genuine app</td>
+    <td>Not stored by us</td></tr>
+</table>
+<p>Our server's technical logs (time, function called, model used, minutes,
+  and the standard request details Google Cloud records, such as IP address)
+  contain no audio or text and are kept for 30 days for troubleshooting.</p>
+
+<h2>Recording other people</h2>
+<p>You are responsible for following the law where you record. Tell people
+  when you record them and get their consent where it is required.</p>
+
+<h2>Health information</h2>
+<p>If you use the doctor's visit template, the recording may contain health
+  information. It is handled exactly as above: processed only to produce your
+  note, never stored on our server, never used for anything else. The summary
+  is not medical advice.</p>
+
+<h2>Your choices and rights</h2>
+<ul>
+  <li>Delete one note, or everything, from inside the app at any time.
+    "Delete all" also removes the long-recording records on our server.
+    The monthly usage counters stay until the month ends so that deleting
+    cannot be used to reset the free allowance.</li>
+  <li>To have your anonymous ID and every server record deleted, or to get a
+    copy of them, email <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a>. We
+    answer within 30 days.</li>
+  <li>You can also complain to your data protection authority (in Türkiye, the
+    KVKK Board; in the EU, your local authority).</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and we do not knowingly
+  process their data.</p>
+
+<h2>Transfers outside your country</h2>
+<p>Our server runs in the EU. Google and RevenueCat may process data in the
+  USA and other countries under their own safeguards (standard contractual
+  clauses).</p>
+
+<h2>Changes</h2>
+<p>We will update the date above and, for important changes, tell you in the app.</p>
+
+<hr>
+<h2 id="tr">Türkçe özet ve KVKK aydınlatma metni</h2>
+<p><strong>Veri sorumlusu:</strong> Pikko Games (gerçek kişi geliştirici, Türkiye), <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a>.</p>
+<ul>
+  <li>Hesap açılmaz; uygulama anonim bir kimlikle çalışır. Ad, e-posta, rehber, konum istenmez.</li>
+  <li>Kayıtlar, dökümler ve notlar yalnız telefonunuzda saklanır.</li>
+  <li>Ses yalnız döküm istediğinizde sunucumuza (Google Cloud, Belçika) gider, bellekte işlenip Google Gemini API'ye iletilir, hiçbir yere kaydedilmez. Kayıtlarınız ve metinleriniz yapay zekâ eğitiminde kullanılmaz.</li>
+  <li>Sunucuda yalnız kullanım sayaçları (bu ay dökülen dakika, sorulan soru, soru paketi, abonelik bitiş tarihi) ve uzun kayıtların teknik iş kaydı (şablon ve parça numarası; ses ya da metin yok) tutulur.</li>
+  <li>Satın almalar RevenueCat (ABD) ve Google Play / App Store üzerinden işlenir.</li>
+  <li>Reklam, reklam kimliği, uygulamalar arası izleme ve analitik yoktur.</li>
+</ul>
+<p><strong>Amaç ve hukuki sebep:</strong> döküm, özet ve soru hizmetinin sunulması, ücretsiz kota ve aboneliğin uygulanması (sözleşmenin ifası, KVKK m.5/2-c) ve kötüye kullanımın önlenmesi (meşru menfaat, m.5/2-f). Doktor şablonuyla sağlık verisi içeren kayıtlar yalnız sizin isteğinizle ve yalnız notunuzu üretmek için işlenir.</p>
+<p><strong>Yurt dışına aktarım:</strong> Google ve RevenueCat verileri ABD dahil başka ülkelerde, standart sözleşmeler çerçevesinde işleyebilir (KVKK m.9).</p>
+<p><strong>Haklarınız (KVKK m.11):</strong> bilgi talep etme, düzeltme, silme, itiraz. Uygulamadaki "Bütün kayıtları ve notları sil" telefondaki her şeyi ve sunucudaki iş kayıtlarını siler; aylık sayaçlar ay sonuna kadar kalır. Sunucudaki her kaydın silinmesi için e-posta ile başvurabilirsiniz; 30 gün içinde yanıt verilir.</p>
+<p>Başkalarını kaydederken yasalara uymak ve gerekiyorsa izin almak kullanıcının sorumluluğundadır.</p>
+
+<hr>
+<h2 id="es">Resumen en español</h2>
+<ul>
+  <li>Sin cuenta: la app funciona con un ID anónimo. No pedimos nombre, correo, contactos ni ubicación.</li>
+  <li>Grabaciones, transcripciones y notas se guardan solo en tu teléfono.</li>
+  <li>El audio sale del teléfono solo al transcribir: nuestro servidor (Google Cloud, Bélgica) lo envía en memoria a la API de Google Gemini y nunca lo guarda. Tus grabaciones no se usan para entrenar modelos de IA.</li>
+  <li>En el servidor solo guardamos contadores de uso y registros técnicos sin audio ni texto.</li>
+  <li>Las compras pasan por RevenueCat (EE. UU.) y Google Play / App Store.</li>
+  <li>Sin anuncios, sin ID publicitario, sin seguimiento ni analítica.</li>
+  <li>Puedes borrarlo todo desde Ajustes, o pedir por correo que eliminemos tu ID y todos los registros del servidor.</li>
+</ul>
+<p>Contacto: <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a></p>
+
+</body>
+</html>
