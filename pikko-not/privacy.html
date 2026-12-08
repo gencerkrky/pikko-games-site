@@ -31,9 +31,11 @@
 
 <p>
   Pikko Notes (Android package and iOS bundle <code>com.pikkogames.notes</code>,
-  listed in the stores as "Voice Recorder &amp; AI Note Taker") records audio on your phone and, when you ask
-  it to, turns a recording into a transcript, a summary and answers to your
-  questions. This policy explains what leaves your phone, why, and for how long.
+  listed in the stores as "Voice Recorder &amp; AI Note Taker", in Turkish as
+  "Ses Kaydedici ve AI Not Tutma" and under translated names in other languages)
+  is a note-taking app: it records audio on your phone, or opens an audio file you
+  choose, and when you ask it to, turns it into a transcript, a summary, a
+  translation, a study set and answers to your questions. This policy explains what leaves your phone, why, and for how long.
 </p>
 
 <h2>Who we are</h2>
@@ -46,10 +48,12 @@
 <ul>
   <li>No account, no name, no email. The app works with an anonymous ID.</li>
   <li>Your recordings, transcripts and notes are stored on your phone only.</li>
-  <li>Audio leaves your phone only when a recording is transcribed. Our server
-    passes it to Google's Gemini API in memory and never saves it.</li>
+  <li>Audio leaves your phone only when a recording or an imported file is
+    transcribed. Our server passes it to Google's Gemini API in memory and never saves it.</li>
   <li>Your recordings and transcripts are not used to train AI models.</li>
-  <li>No ads, no advertising ID, no tracking across apps, no analytics SDK.</li>
+  <li>No ads, no advertising ID, no tracking across apps.</li>
+  <li>Anonymous app events (for example "note ready", "paywall shown") and crash
+    reports help us fix problems. They never contain audio, text, titles or file names.</li>
 </ul>
 
 <h2>What stays on your phone</h2>
@@ -61,29 +65,37 @@
 <h2>What leaves your phone, and why</h2>
 <table>
   <tr><th>Data</th><th>Sent to</th><th>Why</th><th>Kept</th></tr>
-  <tr><td>Audio of a recording you transcribe, its length, the chosen template and your word list</td>
+  <tr><td>Audio of a recording or imported audio file you transcribe, its length and format, the chosen template and your word list</td>
     <td>Our server (Google Cloud Functions, Belgium, europe-west1), then the Google Gemini API</td>
     <td>To produce the transcript and summary</td>
     <td>Not stored by us. Processed in memory only. Google may keep request data for a limited time to detect abuse, as its Gemini API terms describe, and does not use paid API data to train its models.</td></tr>
-  <tr><td>Transcript text, when you create a summary of a long recording or ask a question</td>
+  <tr><td>Transcript and summary text, when you create a summary of a long recording, ask a question, translate a note or create a study set</td>
     <td>Our server, then the Google Gemini API</td>
-    <td>To write the summary or answer the question</td>
+    <td>To write the summary, answer, translation or study set (flashcards and quiz)</td>
     <td>Not stored by us (same as above)</td></tr>
   <tr><td>Anonymous user ID</td><td>Google Firebase Authentication</td>
     <td>To keep your monthly allowance and subscription together without an account</td>
     <td>Until you ask us to delete it</td></tr>
-  <tr><td>Usage counters: minutes transcribed this month, questions asked, question packs, subscription end date, technical records of long recordings (template and part numbers, no audio or text), times of recent questions</td>
+  <tr><td>Usage counters: minutes transcribed this month, minute packs, questions asked, question packs, translations and study sets this month, subscription end date, technical records of long recordings (template and part numbers, no audio or text), times of recent questions</td>
     <td>Google Cloud Firestore (europe-west1)</td>
     <td>To apply the free allowance, the subscription and fair-use limits</td>
     <td>Counters are reset every month; records are deleted on request</td></tr>
   <tr><td>Purchase and subscription status, anonymous user ID, store receipt</td>
     <td>RevenueCat, Inc. (USA), and Google Play or the Apple App Store</td>
-    <td>To sell and verify subscriptions and question packs</td>
+    <td>To sell and verify subscriptions, minute packs and question packs</td>
     <td>As long as needed for billing, tax and refunds</td></tr>
   <tr><td>A device integrity signal</td>
     <td>Google Play Integrity (Android) or Apple App Attest / DeviceCheck (iOS), through Firebase App Check</td>
     <td>To block requests that do not come from the genuine app</td>
     <td>Not stored by us</td></tr>
+  <tr><td>App events (screen and feature names, counts, plan type) with an app-instance ID; no audio, text, titles or file names. No advertising ID is collected.</td>
+    <td>Google Analytics for Firebase</td>
+    <td>To see which features work and where people get stuck</td>
+    <td>Up to 14 months, then deleted by Google</td></tr>
+  <tr><td>Crash reports: stack trace, device model, OS and app version, an installation ID</td>
+    <td>Firebase Crashlytics (Google)</td>
+    <td>To find and fix crashes (release builds only)</td>
+    <td>Up to 90 days</td></tr>
 </table>
 <p>Our server's technical logs (time, function called, model used, minutes,
   and the standard request details Google Cloud records, such as IP address)
@@ -130,10 +142,13 @@
 <ul>
   <li>Hesap açılmaz; uygulama anonim bir kimlikle çalışır. Ad, e-posta, rehber, konum istenmez.</li>
   <li>Kayıtlar, dökümler ve notlar yalnız telefonunuzda saklanır.</li>
-  <li>Ses yalnız döküm istediğinizde sunucumuza (Google Cloud, Belçika) gider, bellekte işlenip Google Gemini API'ye iletilir, hiçbir yere kaydedilmez. Kayıtlarınız ve metinleriniz yapay zekâ eğitiminde kullanılmaz.</li>
-  <li>Sunucuda yalnız kullanım sayaçları (bu ay dökülen dakika, sorulan soru, soru paketi, abonelik bitiş tarihi) ve uzun kayıtların teknik iş kaydı (şablon ve parça numarası; ses ya da metin yok) tutulur.</li>
+  <li>Pikko Not mağazalarda "Ses Kaydedici ve AI Not Tutma" adıyla yer alan bir not tutma uygulamasıdır.</li>
+  <li>Ses (kayıt ya da seçtiğiniz ses dosyası) yalnız döküm istediğinizde sunucumuza (Google Cloud, Belçika) gider, bellekte işlenip Google Gemini API'ye iletilir, hiçbir yere kaydedilmez. Kayıtlarınız ve metinleriniz yapay zekâ eğitiminde kullanılmaz.</li>
+  <li>Özet, soru, çeviri ve çalışma seti (kartlar ve test) için döküm metni aynı yolla işlenir, saklanmaz.</li>
+  <li>Sunucuda yalnız kullanım sayaçları (bu ay dökülen dakika, dakika paketi, sorulan soru, soru paketi, bu ayki çeviri ve çalışma seti, abonelik bitiş tarihi) ve uzun kayıtların teknik iş kaydı (şablon ve parça numarası; ses ya da metin yok) tutulur.</li>
   <li>Satın almalar RevenueCat (ABD) ve Google Play / App Store üzerinden işlenir.</li>
-  <li>Reklam, reklam kimliği, uygulamalar arası izleme ve analitik yoktur.</li>
+  <li>Reklam, reklam kimliği ve uygulamalar arası izleme yoktur.</li>
+  <li>Hataları düzeltmek için anonim uygulama olayları (Google Analytics for Firebase, en çok 14 ay) ve çökme raporları (Firebase Crashlytics, en çok 90 gün) toplanır; bunlarda ses, metin, başlık ya da dosya adı bulunmaz.</li>
 </ul>
 <p><strong>Amaç ve hukuki sebep:</strong> döküm, özet ve soru hizmetinin sunulması, ücretsiz kota ve aboneliğin uygulanması (sözleşmenin ifası, KVKK m.5/2-c) ve kötüye kullanımın önlenmesi (meşru menfaat, m.5/2-f). Doktor şablonuyla sağlık verisi içeren kayıtlar yalnız sizin isteğinizle ve yalnız notunuzu üretmek için işlenir.</p>
 <p><strong>Yurt dışına aktarım:</strong> Google ve RevenueCat verileri ABD dahil başka ülkelerde, standart sözleşmeler çerçevesinde işleyebilir (KVKK m.9).</p>
@@ -145,10 +160,11 @@
 <ul>
   <li>Sin cuenta: la app funciona con un ID anónimo. No pedimos nombre, correo, contactos ni ubicación.</li>
   <li>Grabaciones, transcripciones y notas se guardan solo en tu teléfono.</li>
-  <li>El audio sale del teléfono solo al transcribir: nuestro servidor (Google Cloud, Bélgica) lo envía en memoria a la API de Google Gemini y nunca lo guarda. Tus grabaciones no se usan para entrenar modelos de IA.</li>
+  <li>El audio (una grabación o un archivo que elijas) sale del teléfono solo al transcribir: nuestro servidor (Google Cloud, Bélgica) lo envía en memoria a la API de Google Gemini y nunca lo guarda. Tus grabaciones no se usan para entrenar modelos de IA.</li>
   <li>En el servidor solo guardamos contadores de uso y registros técnicos sin audio ni texto.</li>
   <li>Las compras pasan por RevenueCat (EE. UU.) y Google Play / App Store.</li>
-  <li>Sin anuncios, sin ID publicitario, sin seguimiento ni analítica.</li>
+  <li>Resúmenes, preguntas, traducciones y sets de estudio procesan el texto de la transcripción de la misma forma, sin guardarlo.</li>
+  <li>Sin anuncios, sin ID publicitario y sin seguimiento entre apps. Eventos anónimos de uso (Google Analytics for Firebase) e informes de fallos (Firebase Crashlytics), sin audio ni texto.</li>
   <li>Puedes borrarlo todo desde Ajustes, o pedir por correo que eliminemos tu ID y todos los registros del servidor.</li>
 </ul>
 <p>Contacto: <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a></p>
