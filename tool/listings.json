@@ -5,7 +5,7 @@
       "Easy sudoku to expert, large print digits, no internet needed. Daily puzzle."
     ],
     "tr-TR": [
-      "Sudoku: Klasik Bulmaca Oyunu",
+      "Sudoku İnternetsiz Bulmaca",
       "Kolay sudokudan ustaya: büyük rakamlar, internetsiz oyun, her gün yeni bulmaca."
     ],
     "languages": 12,
@@ -37,7 +37,7 @@
   },
   "oceandrop": {
     "en-US": [
-      "Ocean Drop: Sea Animal Merge",
+      "Ocean Drop: Merge Sea Animals",
       "Merge puzzle: drop cute sea animals, merge two of a kind, grow a whale!"
     ],
     "tr-TR": [
@@ -49,7 +49,7 @@
   },
   "petek": {
     "en-US": [
-      "Honeycomb: Hex Logic Puzzle",
+      "Honeycomb: Hex Logic Puzzles",
       "Hex logic puzzles on a honeycomb grid. Every puzzle solvable without guessing."
     ],
     "tr-TR": [
@@ -69,12 +69,12 @@
       "Her kediye kutusunu bul! Tek kurallı, sevimli kedili mantık bulmacaları."
     ],
     "languages": 14,
-    "live": false
+    "live": true
   },
   "penguinslide": {
     "en-US": [
-      "Penguin Slide: Logic Puzzle",
-      "Tap a penguin family and watch it slide off the ice! A cozy 3D logic puzzle."
+      "Penguin Slide: Logic Puzzles",
+      "Cozy logic puzzles and penguin games: slide each family off the ice, in order!"
     ],
     "tr-TR": [
       "Kaygan Buz: Penguen Bulmacası",
@@ -109,7 +109,7 @@
   },
   "spades": {
     "en-US": [
-      "Spades Card Game - Offline",
+      "Spades Offline: Card Game",
       "Classic Spades card game offline. Bid, go nil, dodge bags. Fair AI partner."
     ],
     "tr-TR": [
@@ -165,7 +165,7 @@
       "Klasik eşli Kanasta, internetsiz. Adil dağıtım ve akıllı bir bilgisayar ortak."
     ],
     "languages": 6,
-    "live": false
+    "live": true
   },
   "skat": {
     "en-US": [
@@ -181,7 +181,7 @@
   },
   "ginrummy": {
     "en-US": [
-      "Gin Rummy Offline: Knock & Gin",
+      "Gin Rummy Offline: Card Game",
       "Classic Gin Rummy card game, offline. Knock, gin, undercut. Fair AI, Daily Deal."
     ],
     "tr-TR": [
@@ -197,7 +197,7 @@
       "Classic backgammon & tavla vs a fair computer. Sealed dice you can check."
     ],
     "tr-TR": [
-      "Tavla - Çevrimdışı Backgammon",
+      "Tavla İnternetsiz - Backgammon",
       "Klasik tavla ve backgammon, adil bilgisayara karşı. Mühürlü, kontrol edilen zar."
     ],
     "languages": 12,
@@ -230,7 +230,7 @@
   "fetih": {
     "en-US": [
       "Conquest Isles: Territory War",
-      "Offline island conquest strategy with fair luck and an AI that never cheats."
+      "Territory war strategy offline: conquer islands vs an AI that never cheats."
     ],
     "tr-TR": [
       "Conquest Isles: Bölge Savaşı",
@@ -241,11 +241,11 @@
   },
   "reef": {
     "en-US": [
-      "Pikko Aquarium: Idle Fish",
+      "Idle Aquarium: Fish Tank Game",
       "A calm idle aquarium: collect 45 real fish, evolve them and decorate your reef."
     ],
     "tr-TR": [
-      "Pikko Aquarium: Balık Oyunu",
+      "Idle Akvaryum: Balık Oyunu",
       "Sakin bir boşta akvaryum: 45 gerçek balık topla, evrimleştir, resifini süsle."
     ],
     "languages": 6,
@@ -257,7 +257,7 @@
       "Idle cooking tycoon: build street food stalls, serve the rush, earn offline."
     ],
     "tr-TR": [
-      "Sokak Lezzetleri: Kafe Tycoon",
+      "Sokak Lezzetleri: Idle Tycoon",
       "Idle yemek tycoon: sokak lezzeti tezgâhları kur, yoğun saati yetiştir."
     ],
     "languages": 12,
@@ -266,7 +266,7 @@
   "koy": {
     "en-US": [
       "Stack Village: Card Crafting",
-      "Stack cards to gather, craft and build a cozy village of cute Pikkos."
+      "Cozy village builder: stack cards to gather, craft and grow a home for Pikkos."
     ],
     "tr-TR": [
       "Stack Village: Kartla Köy Kur",
@@ -285,6 +285,18 @@
       "Yüz, kaç, çöp dalgalarını temizle. Otomatik saldırı, 20 deniz kahramanı."
     ],
     "languages": 6,
+    "live": false
+  },
+  "notes": {
+    "en-US": [
+      "Voice Recorder & AI Note Taker",
+      "Record, transcribe and summarize: audio to text with speakers and action items."
+    ],
+    "tr-TR": [
+      "Ses Kaydedici ve AI Not Tutma",
+      "Sesten yazıya: kaydet, metne çevir, özetle. Toplantı ve ders notu, yapılacaklar."
+    ],
+    "languages": 9,
     "live": false
   }
 }

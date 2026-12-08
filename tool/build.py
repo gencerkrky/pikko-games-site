@@ -51,6 +51,10 @@ GAMES = {
     'action': [
         ('reefguard', 'Reef Guard', 'Reef Guard'),
     ],
+    # Not a game: the note-taking app (package com.pikkogames.notes).
+    'apps': [
+        ('notes', 'Voice Recorder & AI Note Taker', 'Ses Kaydedici ve AI Not Tutma'),
+    ],
 }
 
 # App Store ids of the games live on iPhone (App Store Connect). A game live only on iPhone still gets a
@@ -66,6 +70,7 @@ SECTIONS = {
     'board': ('Board games', 'Tahta oyunları'),
     'idle': ('Relaxing', 'Rahatlatıcı'),
     'action': ('Action', 'Aksiyon'),
+    'apps': ('Apps', 'Uygulamalar'),
 }
 
 YOUTUBE = 'https://www.youtube.com/@Pikko-Games'
