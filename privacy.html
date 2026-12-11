@@ -55,7 +55,7 @@
   identifier. Some games (currently Ocean Drop, Sudoku, Belote, Canasta, Mancala,
   Nine Men's Morris, Skat, Gin Rummy, Street Food Idle, Honeycomb, Stack Village, Conquest Isles,
   Killer Sudoku, Item Upgrade: Forge Legend, Pikko Arena, Cat &amp; Box, Penguin Bridges,
-  Penguin Slide and Tidal Harbor) also send crash reports and anonymous usage statistics through Google
+  Penguin Slide, Tidal Harbor, Whisker Market and Neon Alley) also send crash reports and anonymous usage statistics through Google
   Firebase, so we can fix bugs.
   Ocean Drop's daily ranking sends your Daily Jar score, with a random ID
   that is not linked to you, so it can show where you placed. Pikko Aquarium
@@ -97,7 +97,21 @@
     <td>Ad delivery, measurement and fraud prevention</td>
     <td>Google AdMob</td>
   </tr>
+  <tr>
+    <td>Advertising ID, device and app information, coarse region, ad interactions and diagnostics, when AdMob picks a Unity Ads ad</td>
+    <td>Ad delivery, measurement and fraud prevention</td>
+    <td>Unity Ads (Unity Technologies), through AdMob mediation</td>
+  </tr>
 </table>
+
+<p>
+  Some games (currently Penguin Slide, Penguin Bridges, Tidal Harbor and Neon Alley)
+  let AdMob fill an ad slot with an ad from Unity Ads. AdMob passes on the consent you gave in
+  the privacy message, and Unity Ads then receives the data listed above for that ad.
+  Unity's handling is described in the
+  <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player
+  and App User Privacy Policy</a>.
+</p>
 
 <p>
   Google's own handling of that data is described in
@@ -108,7 +122,8 @@
 <h2>Measuring our TikTok ads</h2>
 <p>
   We advertise our games on TikTok. To learn which of those ads lead to installs, our games
-  include the TikTok Business SDK (Pikko Not, the voice recorder, does not). It is switched on
+  include the TikTok Business SDK (Pikko Not, the voice recorder, Tidal Harbor and Neon Alley do not;
+  in Whisker Market, Penguin Slide and Penguin Bridges it is currently active on iOS only). It is switched on
   only after you have agreed in the privacy message (in the EEA, the UK and Switzerland: consent to
   store information on your device and to measure ad performance). If you do not agree, or later
   withdraw your consent in the game's privacy choices, nothing is sent to TikTok.
@@ -135,8 +150,8 @@
 <p>
   Ocean Drop, Sudoku, Belote, Canasta, Mancala, Nine Men's Morris, Skat,
   Gin Rummy, Street Food Idle, Honeycomb, Stack Village, Conquest Isles,
-  Killer Sudoku, Item Upgrade: Forge Legend, Cat &amp; Box, Penguin Bridges, Penguin Slide and Tidal Harbor
-  use Google Firebase Crashlytics and Google Analytics for Firebase. If a game crashes, a crash report is sent so we can
+  Killer Sudoku, Item Upgrade: Forge Legend, Cat &amp; Box, Penguin Bridges, Penguin Slide, Tidal Harbor,
+  Whisker Market and Neon Alley use Google Firebase Crashlytics and Google Analytics for Firebase. If a game crashes, a crash report is sent so we can
   find and fix the problem. The games also record simple gameplay events, such
   as a game or run starting or ending, its score, or a power-up or hint being
   used, so we can see which parts of the game work and which do not.
@@ -153,12 +168,17 @@
     <td>Understanding how the game is played, to improve it</td>
     <td>Google Analytics for Firebase</td>
   </tr>
+  <tr>
+    <td>Purchase history: which in-app item was bought, its price and currency (never your payment details)</td>
+    <td>Counting sales and seeing which offers players find useful</td>
+    <td>Google Analytics for Firebase (recorded automatically by the Android SDK)</td>
+  </tr>
 </table>
 <p>
   This data is not linked to your name, email or any account, is not sold, and
   is not used for advertising. Crash reports are kept for 90 days; analytics
   events for up to 14 months. In the European Economic Area, the UK and
-  Switzerland, Item Upgrade: Forge Legend collects usage statistics only after
+  Switzerland, Item Upgrade: Forge Legend and Neon Alley collect usage statistics only after
   you agree in the consent message, and stops when you withdraw that consent
   from the privacy settings option in the game. Google's handling is described in the
   <a href="https://firebase.google.com/support/privacy">Firebase privacy
@@ -234,6 +254,43 @@
 
 ===== END TAVLA ONLINE ===== -->
 
+<h2 id="by-game">Which services each game uses</h2>
+<p>
+  For our newest games, this is the full list of third-party services in the Android and iOS apps.
+  None of them asks for an account, and the game data itself stays on your device.
+</p>
+<table>
+  <tr><th>Game</th><th>Services</th></tr>
+  <tr>
+    <td>Whisker Market</td>
+    <td>Google AdMob with the Google consent message (UMP); Google Analytics for Firebase;
+      Firebase Crashlytics; Google Play Billing (purchases); TikTok Business SDK (iOS only, after consent)</td>
+  </tr>
+  <tr>
+    <td>Penguin Slide</td>
+    <td>Google AdMob with the Google consent message (UMP) and Unity Ads through AdMob mediation;
+      Google Analytics for Firebase; Firebase Crashlytics; Google Play Billing; TikTok Business SDK
+      (iOS only for now, after consent)</td>
+  </tr>
+  <tr>
+    <td>Penguin Bridges</td>
+    <td>Google AdMob with the Google consent message (UMP) and Unity Ads through AdMob mediation;
+      Google Analytics for Firebase; Firebase Crashlytics; Google Play Billing; TikTok Business SDK
+      (iOS only for now, after consent)</td>
+  </tr>
+  <tr>
+    <td>Tidal Harbor</td>
+    <td>Google AdMob with the Google consent message (UMP) and Unity Ads through AdMob mediation;
+      Google Analytics for Firebase; Firebase Crashlytics; Google Play Billing</td>
+  </tr>
+  <tr>
+    <td>Neon Alley</td>
+    <td>Google AdMob with the Google consent message (UMP) and Unity Ads through AdMob mediation;
+      Google Analytics for Firebase (after consent); Firebase Crashlytics; Google Play Billing;
+      Game Center achievements on iOS</td>
+  </tr>
+</table>
+
 <h2>Notifications and sharing</h2>
 <p>
   Some games can show reminders (for example, that your aquarium has finished
@@ -280,7 +337,10 @@
   Aquarium, Street Food Idle and Item Upgrade: Forge Legend) are handled by
   Google Play. We never see or store your payment
   details. The app only records what was bought, on your device, and asks
-  Google Play to confirm the purchase so it can be restored.
+  Google Play to confirm the purchase so it can be restored. In the games that
+  use Google Analytics for Firebase, the Android SDK also records that a
+  purchase happened (item, price and currency), as described
+  <a href="#by-game">above</a>. Purchases are never sent to TikTok.
 </p>
 
 <h2>Children</h2>
@@ -313,6 +373,28 @@
   request. You can also complain to your data protection authority (in
   Türkiye, the Personal Data Protection Authority, KVKK).
 </p>
+<p id="delete-request">
+  <strong>Asking us to delete your data:</strong> email
+  <a href="mailto:gencerkrky@gmail.com?subject=Data%20deletion%20request">gencerkrky@gmail.com</a>
+  with the subject "Data deletion request" and the name of the game. We delete the analytics and
+  crash data we hold for that game and can link to your request, and reply within 30 days
+  (KVKK and GDPR set at most 30 days and one month). Deleting the app removes everything stored on
+  your device.
+</p>
+
+<h2>US state privacy rights (California and others)</h2>
+<p>
+  We do not sell personal information for money and we do not knowingly sell or share the data of
+  anyone under 16. The advertising identifier and ad interactions that Google AdMob and its
+  mediation partners use for personalised ads may count as "sharing" for cross-context
+  behavioural advertising under the California Consumer Privacy Act (as amended by the CPRA) and
+  similar state laws. To opt out, delete or reset your advertising ID
+  (<em>Settings → Privacy → Ads</em> on Android, or turn off <em>Allow Apps to Request to Track</em>
+  on iOS); the ads you then see are not personalised. You also have the right to know, correct
+  and delete the personal information described here, and we will not treat you differently for
+  using these rights. Send requests to
+  <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a>.
+</p>
 
 <h2>Data retention and deletion</h2>
 <p>
@@ -341,36 +423,71 @@
 
 <h2 id="tr">Türkçe özet ve KVKK aydınlatma metni</h2>
 <p>
+  Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi
+  ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar
+  Hakkında Tebliğ uyarınca hazırlanmıştır ve bütün Pikko Games uygulamalarını kapsar.
+</p>
+<p>
   <strong>Veri sorumlusu:</strong> Pikko Games (Türkiye'de bireysel geliştirici),
   <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a>.
 </p>
 <p>
-  <strong>İşlenen veriler ve amaçlar:</strong> Reklam kimliği, cihaz ve uygulama
-  bilgisi, yaklaşık bölge ve reklam etkileşimleri reklam gösterimi, ölçümü ve
-  dolandırıcılığın önlenmesi için Google AdMob tarafından; çökme kayıtları
-  hataları düzeltmek için Firebase Crashlytics tarafından; oyun içi olaylar ve
-  uygulama örneği kimliği oyunu iyileştirmek için Google Analytics for Firebase
-  tarafından işlenir. Oyunlarımızda (Pikko Not hariç), yalnız rıza verirseniz, reklam
-  kimliği, cihaz bilgisi, ilk açılış ve birkaç oyun aşaması TikTok reklamlarımızın ölçümü
-  için TikTok'a gönderilir; satın almalar gönderilmez. Oyun kayıtları ve ayarlar yalnız cihazınızda kalır.
-  Satın almaları Google Play işler; ödeme bilgilerinizi görmeyiz.
+  <strong>İşlenen veriler ve amaçlar:</strong>
+</p>
+<ul>
+  <li><strong>Reklam:</strong> reklam kimliği, cihaz ve uygulama bilgisi, IP adresinden
+    tahmin edilen yaklaşık bölge, reklam etkileşimleri ve teşhis bilgisi; reklam gösterimi,
+    ölçümü ve dolandırıcılığın önlenmesi için Google AdMob ve (Penguin Slide, Penguin Bridges,
+    Tidal Harbor, Neon Alley gibi oyunlarda) AdMob aracılığıyla Unity Ads tarafından işlenir.</li>
+  <li><strong>Hata ve kullanım istatistiği:</strong> çökme kayıtları ve teşhis bilgisi hataları
+    düzeltmek için Firebase Crashlytics; oyun içi olaylar, uygulama örneği kimliği ve satın alma
+    geçmişi (alınan ürün, fiyat, para birimi; ödeme bilgisi değil) oyunu iyileştirmek için
+    Google Analytics for Firebase tarafından işlenir.</li>
+  <li><strong>TikTok ölçümü:</strong> TikTok SDK'sı bulunan oyunlarda (Pikko Not, Tidal Harbor ve
+    Neon Alley hariç; Whisker Market, Penguin Slide ve Penguin Bridges'te şimdilik yalnız iOS),
+    yalnız rıza verirseniz reklam kimliği, cihaz bilgisi, ilk açılış ve birkaç oyun aşaması
+    TikTok reklamlarımızın ölçümü için TikTok'a gönderilir; satın almalar gönderilmez.</li>
+  <li><strong>Satın almalar:</strong> Google Play (iOS'ta App Store) işler; ödeme bilgilerinizi
+    görmeyiz ve saklamayız.</li>
+  <li>Oyun kayıtları, skorlar ve ayarlar yalnız cihazınızda kalır.</li>
+</ul>
+<p>
+  <strong>Toplama yöntemi ve hukuki sebepler:</strong> Veriler, uygulama içindeki yazılım
+  geliştirme kitleri (SDK) aracılığıyla otomatik yollarla, elektronik ortamda toplanır.
+  Kişiselleştirilmiş reklam, TikTok ölçümü ve (Avrupa Ekonomik Alanı, Birleşik Krallık ve
+  İsviçre'de) kullanım istatistikleri için açık rızanız (KVKK m. 5/1; oyundaki gizlilik
+  seçeneklerinden her zaman geri alabilirsiniz); çökme kayıtları, dolandırıcılığın önlenmesi,
+  kişiselleştirilmemiş reklam ve kullanım istatistikleri için meşru menfaatimiz (m. 5/2-f);
+  satın almalar için sözleşmenin kurulması ve ifası (m. 5/2-c).
 </p>
 <p>
-  <strong>Hukuki sebepler:</strong> Kişiselleştirilmiş reklam ve kullanım
-  istatistikleri için açık rızanız (oyundaki gizlilik ayarlarından her zaman
-  geri alabilirsiniz); çökme kayıtları ve kişiselleştirilmemiş reklam için meşru
-  menfaat; satın almalar için sözleşmenin ifası.
+  <strong>Aktarım:</strong> Veriler yukarıdaki amaçlarla hizmet sağlayıcılarımız Google
+  (AdMob, Firebase, Google Play), Unity Technologies (Unity Ads) ve rıza verdiyseniz TikTok'a
+  aktarılır. Bu şirketlerin sunucuları Türkiye dışında (ABD dahil) olduğundan aktarım, KVKK
+  m. 9 kapsamında standart sözleşmeler ve gerektiğinde açık rızanıza dayanılarak yapılır.
+  Verileriniz satılmaz.
 </p>
 <p>
-  <strong>Aktarım:</strong> Veriler Google'ın Türkiye dışındaki (ABD dahil)
-  sunucularında, Google'ın standart sözleşmeleri kapsamında işlenebilir.
+  <strong>Saklama süresi:</strong> Çökme kayıtları 90 gün, kullanım istatistikleri en fazla 14 ay
+  saklanır; cihazdaki veriler uygulamayı sildiğinizde silinir.
 </p>
 <p>
-  <strong>Haklarınız (KVKK m. 11):</strong> Verilerinizin işlenip işlenmediğini
-  öğrenme, bilgi isteme, düzeltilmesini veya silinmesini isteme, itiraz etme ve
-  zararın giderilmesini talep etme haklarınız vardır. Taleplerinizi
-  <a href="mailto:gencerkrky@gmail.com">gencerkrky@gmail.com</a> adresine
-  iletebilirsiniz; Kişisel Verileri Koruma Kurumu'na da başvurabilirsiniz.
+  <strong>Haklarınız (KVKK m. 11):</strong> Kişisel verilerinizin işlenip işlenmediğini öğrenme;
+  işlenmişse buna ilişkin bilgi talep etme; işlenme amacını ve amacına uygun kullanılıp
+  kullanılmadığını öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme;
+  eksik veya yanlış işlenmişse düzeltilmesini isteme; KVKK m. 7'deki şartlar çerçevesinde
+  silinmesini veya yok edilmesini isteme; düzeltme ve silme işlemlerinin verilerin aktarıldığı
+  üçüncü kişilere bildirilmesini isteme; münhasıran otomatik sistemlerle analiz edilmesi
+  sonucunda aleyhinize bir sonuç çıkmasına itiraz etme; kanuna aykırı işleme nedeniyle zarara
+  uğramanız hâlinde zararın giderilmesini talep etme.
+</p>
+<p>
+  <strong>Başvuru:</strong> Taleplerinizi, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında
+  Tebliğ'e uygun olarak, oyunun adını belirterek
+  <a href="mailto:gencerkrky@gmail.com?subject=KVKK%20basvurusu">gencerkrky@gmail.com</a>
+  adresine e-postayla iletebilirsiniz. Başvurunuz en geç 30 gün içinde ücretsiz sonuçlandırılır.
+  Veri silme talebi için konu satırına "Veri silme talebi" yazmanız yeterlidir. Cevabımızı
+  yeterli bulmazsanız Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
 </p>
 <p>
   <strong>Item Upgrade: Forge Legend (Item Basma: Demirci Efsanesi):</strong>
