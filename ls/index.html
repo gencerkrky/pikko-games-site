@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Laser Strike AR · Join room</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #05070c; color: #fff; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 420px; padding: 32px 24px; text-align: center; }
+  h1 { font-size: 20px; font-weight: 700; margin: 0 0 8px; letter-spacing: .02em; }
+  .label { color: rgba(255,255,255,.55); font-size: 14px; margin-top: 24px; }
+  .code { font-size: 72px; font-weight: 800; letter-spacing: .12em; color: #ffd14d; margin: 4px 0 24px; }
+  a.open { display: block; padding: 18px; border-radius: 12px; background: #33f2d9; color: #000;
+           font-weight: 800; font-size: 20px; text-decoration: none; }
+  p { color: rgba(255,255,255,.7); font-size: 15px; }
+  .bad { color: #ff4d4d; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Laser Strike AR</h1>
+  <div class="label" id="label"></div>
+  <div class="code" id="code">····</div>
+  <a class="open" id="open" href="#"></a>
+  <p id="help"></p>
+</main>
+<script>
+  // The lobby QR points here; this page only hands the 4-letter room code to the game (laserstrike://join/CODE).
+  // The code is checked against the game's alphabet and only ever written as text.
+  (function () {
+    var tr = (navigator.language || "").toLowerCase().indexOf("tr") === 0;
+    var t = tr ? {
+      label: "ODA KODU", open: "OYUNU AÇ",
+      help: "Oyun açılmazsa Laser Strike AR'da ONLINE > KODLA KATIL'a bu kodu yaz.",
+      bad: "Bu bağlantıda geçerli bir oda kodu yok."
+    } : {
+      label: "ROOM CODE", open: "OPEN THE GAME",
+      help: "If the game does not open, type this code in Laser Strike AR under ONLINE > JOIN WITH CODE.",
+      bad: "This link has no valid room code."
+    };
+    document.documentElement.lang = tr ? "tr" : "en";
+    var raw = (new URLSearchParams(location.search).get("c") || "").trim().toUpperCase();
+    var ok = /^[ACDEFHJKLMNPQRTUVWXY]{4}$/.test(raw);
+    var help = document.getElementById("help");
+    var open = document.getElementById("open");
+    document.getElementById("label").textContent = t.label;
+    if (!ok) {
+      open.style.display = "none";
+      help.textContent = t.bad;
+      help.className = "bad";
+      return;
+    }
+    var app = "laserstrike://join/" + raw;
+    document.getElementById("code").textContent = raw;
+    open.textContent = t.open;
+    open.href = app;
+    help.textContent = t.help;
+    // One automatic try; the button stays for browsers that ask the player first.
+    setTimeout(function () { location.href = app; }, 300);
+  })();
+</script>
+</body>
+</html>
