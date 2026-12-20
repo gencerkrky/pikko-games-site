@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Laser Strike AR · Shared marker</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #05070c; color: #fff; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 460px; padding: 32px 24px; text-align: center; }
+  h1 { font-size: 20px; font-weight: 700; margin: 0 0 16px; letter-spacing: .02em; }
+  img { width: 100%; max-width: 320px; background: #fff; border-radius: 8px; }
+  a.get { display: block; margin: 24px 0 8px; padding: 18px; border-radius: 12px; background: #33f2d9; color: #000;
+          font-weight: 800; font-size: 20px; text-decoration: none; }
+  ol { text-align: left; color: rgba(255,255,255,.75); font-size: 15px; padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title"></h1>
+  <img src="marker.png" alt="">
+  <a class="get" id="get" href="marker.pdf"></a>
+  <ol id="steps"></ol>
+</main>
+<script>
+  // Static instructions for the face-to-face online mode; the same image is built into the game (tools/make_marker.py).
+  (function () {
+    var tr = (navigator.language || "").toLowerCase().indexOf("tr") === 0;
+    var t = tr ? {
+      title: "Laser Strike AR · Ortak İşaret", get: "PDF'İ İNDİR (A4)",
+      steps: ["%100 (gerçek boyut) yazdırın; sayfadaki cetvel 10 cm olmalı.",
+              "Duvara ya da masaya düz ve sabit yapıştırın.",
+              "Lobide İŞARETİ TARA'ya basın ve telefonu 2 m'den yakın tutun.",
+              "Maç boyunca işaretin yerini değiştirmeyin."]
+    } : {
+      title: "Laser Strike AR · Shared marker", get: "DOWNLOAD PDF (A4)",
+      steps: ["Print at 100 % (actual size); the ruler on the page must measure 10 cm.",
+              "Fix it flat and still on a wall or a table.",
+              "In the lobby press SCAN MARKER and hold the phone within 2 m.",
+              "Do not move the marker during the match."]
+    };
+    document.documentElement.lang = tr ? "tr" : "en";
+    document.getElementById("title").textContent = t.title;
+    document.getElementById("get").textContent = t.get;
+    var list = document.getElementById("steps");
+    t.steps.forEach(function (s) { var li = document.createElement("li"); li.textContent = s; list.appendChild(li); });
+  })();
+</script>
+</body>
+</html>
