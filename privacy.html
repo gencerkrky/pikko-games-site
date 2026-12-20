@@ -28,7 +28,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated"><a href="./">Pikko Games</a> · Last updated 19 December 2026</p>
+<p class="updated"><a href="./">Pikko Games</a> · Last updated 20 December 2026</p>
 
 <p>
   This policy covers all Pikko Games mobile apps. It explains what the apps
@@ -215,6 +215,14 @@
     <td>Google Firebase Crashlytics</td>
   </tr>
   <tr>
+    <td>Game log summaries: the game's own technical log lines (warnings, errors and online-match events, at most
+      200 lines per session), the phone model, the app version, the room code and a random install code made on
+      first launch (shown on the Report screen). No name, account, location, advertising ID or camera image</td>
+    <td>Finding and fixing bugs, especially in online matches. Sent only while crash reports are on in
+      Settings &gt; Privacy; deleted after 30 days</td>
+    <td>Google Cloud Firestore (our own log storage, nobody else reads it)</td>
+  </tr>
+  <tr>
     <td>Usage statistics (game events such as a run starting or ending, its wave and score, tutorial steps,
       in-app purchases) and an app-instance identifier</td>
     <td>Understanding how the game is played. Only after you agree on the first-launch statistics card, in every
@@ -222,6 +230,11 @@
     <td>Google Analytics for Firebase</td>
   </tr>
 </table>
+<p>
+  In face-to-face online matches, the game looks for people in the camera image on your phone to decide who you hit.
+  Before a match it reduces your outfit to a short colour summary (27 numbers, not a picture) and shares it only with
+  the other players in the same room, for that match; it is not stored. The camera image itself never leaves the phone.
+</p>
 <p>
   Laser Strike AR does not use the advertising ID, contains no ad SDKs and no TikTok SDK. Your progress, weapons and
   settings stay on your device. Purchases of Cells packs and the starter pack are handled by Google Play.
@@ -334,7 +347,7 @@
   <tr>
     <td>Laser Strike AR</td>
     <td>No ads. Camera (on-device only) and Google Play Services for AR (ARCore); Google Analytics for Firebase
-      (after consent); Firebase Crashlytics (can be switched off); Google Play Billing</td>
+      (after consent); Firebase Crashlytics and game log summaries in Cloud Firestore (can be switched off); Google Play Billing</td>
   </tr>
 </table>
 
@@ -498,7 +511,12 @@
     hareketi yalnız cihazınızda işlenir; görüntü kaydedilmez, saklanmaz, hiçbir yere gönderilmez. Destekleyen
     telefonlarda hareket takibini Google Play Services for AR (ARCore) cihaz üzerinde yapar. İzni vermeden de
     kamerasız oynayabilirsiniz. Laser Strike AR'da reklam yoktur; kullanım istatistiği yalnız ilk açılıştaki
-    karta onay verirseniz toplanır, çökme kayıtları Ayarlar &gt; Gizlilik'ten kapatılabilir.</li>
+    karta onay verirseniz toplanır, çökme kayıtları Ayarlar &gt; Gizlilik'ten kapatılabilir. Çökme raporları
+    açıkken oyunun kendi teknik log özetleri (uyarı, hata ve çevrim içi maç satırları; oturum başına en çok 200
+    satır), telefon modeli, sürüm, oda kodu ve ilk açılışta üretilen rastgele kurulum kodu hata ayıklamak için
+    kendi Firestore depomuza gönderilir ve 30 gün sonra silinir; ad, hesap, konum, reklam kimliği ya da kamera
+    görüntüsü gönderilmez. Yüz yüze çevrim içi maçta kıyafetinizin kısa renk özeti (27 sayı, resim değil) yalnız
+    aynı odadaki oyunculara, o maç için gönderilir.</li>
   <li><strong>Satın almalar:</strong> Google Play (iOS'ta App Store) işler; ödeme bilgilerinizi
     görmeyiz ve saklamayız.</li>
   <li>Oyun kayıtları, skorlar ve ayarlar yalnız cihazınızda kalır.</li>
