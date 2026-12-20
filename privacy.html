@@ -195,19 +195,20 @@
   Laser Strike AR places the game's drones in your room. To do that it asks for the camera permission. The live camera
   image is used on your phone only, to draw the room behind the game and to track how the phone moves. We never record,
   save, upload or share camera images or video, and the game does not take photos. You can refuse the permission and
-  still play without the camera, and you can withdraw it at any time in your Android settings.
+  still play without the camera, and you can withdraw it at any time in your phone's settings (Android or iOS).
 </p>
 <p>
   On phones that support it, motion tracking is done by Google Play Services for AR (ARCore), which processes the camera
   data on the device and handles it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
-  The game tells you this in its Help screen.
+  The game tells you this in its Help screen. On iPhone, motion tracking uses Apple's ARKit, which also runs entirely on
+  the device; no camera data leaves the phone.
 </p>
 <table>
   <tr><th>Data</th><th>Purpose</th><th>Shared with</th></tr>
   <tr>
     <td>Live camera image and phone motion (processed on the device, not stored)</td>
     <td>Showing the game in your room and tracking the phone's position</td>
-    <td>Nobody (on-device processing by the game and Google Play Services for AR)</td>
+    <td>Nobody (on-device processing by the game, Google Play Services for AR on Android, ARKit on iPhone)</td>
   </tr>
   <tr>
     <td>Crash logs and diagnostics</td>
